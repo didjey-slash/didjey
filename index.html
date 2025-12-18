@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сумки из бусин ручной работы | Уникальные аксессуары</title>
+    
+    <!-- Шрифты для элегантности -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <!-- Иконки -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Мои стили -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Favicon (маленькая иконка в браузере) -->
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <div class="logo-icon">✨</div>
+                <h1>Bead<span>Bags</span></h1>
+                <p class="tagline">рукотворная роскошь</p>
+            </div>
+            
+            <nav class="nav">
+                <a href="#home" class="nav-link active">Главная</a>
+                <a href="#catalog" class="nav-link">Каталог</a>
+                <a href="#about" class="nav-link">О мастере</a>
+                <a href="#process" class="nav-link">Процесс</a>
+                <a href="#contacts" class="nav-link">Контакты</a>
+                <button class="chat-btn" id="openChat">
+                    <i class="fas fa-comments"></i> Задать вопрос
+                </button>
+            </nav>
+            
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Герой-секция -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <!-- Бусины на фоне -->
+            <div class="beads-bg">
+                <div class="bead bead-1"></div>
+                <div class="bead bead-2"></div>
+                <div class="bead bead-3"></div>
+                <div class="bead bead-4"></div>
+                <div class="bead bead-5"></div>
+            </div>
+        </div>
+        
+        <div class="container">
+            <div class="hero-content">
+                <h2 class="hero-title">Каждая бусина — искусство</h2>
+                <p class="hero-subtitle">Уникальные сумки ручной работы из жемчужных, кристальных и разноцветных бусин</p>
+                
+                <div class="color-palette">
+                    <div class="color-sample white" title="Белые"></div>
+                    <div class="color-sample pearl" title="Жемчужные"></div>
+                    <div class="color-sample navy" title="Темно-синие"></div>
+                    <div class="color-sample crystal" title="Кристальные"></div>
+                    <div class="color-sample pink" title="Розовые"></div>
+                </div>
+                
+                <a href="#catalog" class="btn-primary">
+                    <span>Смотреть коллекцию</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Каталог сумок -->
+    <section class="catalog" id="catalog">
+        <div class="container">
+            <h2 class="section-title">Коллекция сумок</h2>
+            <p class="section-subtitle">Каждая — единственная в своём роде</p>
+            
+            <!-- Фильтры по цветам -->
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">Все</button>
+                <button class="filter-btn" data-filter="white">Белые</button>
+                <button class="filter-btn" data-filter="pearl">Жемчужные</button>
+                <button class="filter-btn" data-filter="navy">Темно-синие</button>
+                <button class="filter-btn" data-filter="crystal">Кристальные</button>
+                <button class="filter-btn" data-filter="multicolor">Разноцветные</button>
+            </div>
+            
+            <!-- Сетка товаров -->
+            <div class="products-grid" id="productsGrid">
+                <!-- Товары будут добавляться через JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- О мастере -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <!-- Здесь будет твое фото -->
+                    <div class="image-placeholder">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                </div>
+                
+                <div class="about-text">
+                    <h2 class="section-title">Мастер за работой</h2>
+                    <p class="about-description">
+                        Привет! Я создаю сумки из бусин уже больше полугода. 
+                        Каждую сумку я делаю с любовью и вниманием к деталям. 
+                        Бусины подбираю вручную, чтобы сочетание цветов и текстур было идеальным.
+                    </p>
+                    
+                    <div class="stats">
+                        <div class="stat">
+                            <div class="stat-number">1000+</div>
+                            <div class="stat-label">бусин в работе</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">48+</div>
+                            <div class="stat-label">часов на одну сумку</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">Принимаю заказы<div>
+                            <div class="stat-label">на ваш вкус и цвет</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Процесс создания -->
+    <section class="process" id="process">
+        <div class="container">
+            <h2 class="section-title">Как создаются сумки</h2>
+            
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Идея и эскиз</h3>
+                        <p>Рисую эскиз будущей сумки, подбираю цветовую гамму</p>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Подбор бусин</h3>
+                        <p>Выбираю каждую бусину: жемчужные, кристальные, стеклянные</p>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Ручное плетение</h3>
+                        <p>Плету основу специальной нитью, создавая узор</p>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Сборка и отделка</h3>
+                        <p>Добавляю фурнитуру: замки, цепочки, подкладку</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section class="contacts" id="contacts">
+        <div class="container">
+            <h2 class="section-title">Как связаться</h2>
+            
+            <div class="contact-info">
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h3>WhatsApp/Telegram</h3>
+                        <a href="https://wa.me/78634253749">+7 (863) 425-37-49</a>
+                        <p>Быстрый ответ в мессенджерах</p>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h3>Email</h3>
+                        <a href="mailto:hello@tvoi-sumki.ru">hadizasahmuradova@gmail.com</a>
+                        <p>Ответ в течение 24 часов</p>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h3>Instagram</h3>
+                        <a href="https://instagram.com/didjey783">@didjey783</a>
+                        <p>Больше фото и видео процесса</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Чат -->
+    <div class="chat-widget" id="chatWidget">
+        <div class="chat-header">
+            <div class="chat-title">
+                <i class="fas fa-comments"></i>
+                <h3>Чат с мастером</h3>
+                <span class="status online" id="chatStatus">Онлайн</span>
+            </div>
+            <button class="close-chat" id="closeChat">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        
+        <div class="chat-messages" id="chatMessages">
+            <div class="message system">
+                <p>👋HOLA!</p>
+                <p>Здравствуйте! Я мастер, создаю эти сумки. Задайте любой вопрос!</p>
+            </div>
+        </div>
+        
+        <div class="chat-input">
+            <input type="text" 
+                   id="messageInput" 
+                   placeholder="Напишите сообщение..."
+                   maxlength="500">
+            <button id="sendMessage" class="send-btn">
+                <i class="fas fa-paper-plane"></i>  
+            </button>
+        </div>
+        
+        <div class="quick-questions">
+            <button class="quick-btn" data-question="Есть ли скидка при заказе двух сумок?">
+                Есть скидка на две сумки?
+            </button>
+            <button class="quick-btn" data-question="Можно ли сделать сумку другого цвета?">
+                Другой цвет?
+            </button>
+            <button class="quick-btn" data-question="Какой срок изготовления?">
+                Срок изготовления?
+            </button>
+        </div>
+    </div>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo-icon">✨</div>
+                    <div>
+                        <h3>BeadBags</h3>
+                        <p>Сумки, которые говорят о вас</p>
+                    </div>
+                </div>
+                
+                <div class="footer-security">
+                    <div class="security-badge">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>SSL защита</span>
+                    </div>
+                </div>
+                
+                <div class="footer-copyright">
+                    <p>© 2025 BeadElegance. Все права защищены.</p>
+                    <p class="privacy">
+                        <a href="#">Политика конфиденциальности</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно товара -->
+    <div class="modal" id="productModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-body" id="modalBody">
+                <!-- Контент будет добавляться через JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Подключение скриптов -->
+    <script src="script.js"></script>
+    <script src="chat.js"></script>
+</body>
+</html>
